@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\facec.lab04\\Downloads\\2026-programacao-iv-api-catalogo-main\\2026-programacao-iv-api-catalogo-main\\umfgcloud.loja.service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BB4DA88-13CE-4418-8915-7FC269BF881F}|umfgcloud.aplicacao.service.testes\\umfgcloud.aplicacao.service.testes.csproj|c:\\users\\facec.lab04\\downloads\\2026-programacao-iv-api-catalogo-main\\2026-programacao-iv-api-catalogo-main\\umfgcloud.loja.service\\umfgcloud.aplicacao.service.testes\\classes\\produtoservicotestes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BB4DA88-13CE-4418-8915-7FC269BF881F}|umfgcloud.aplicacao.service.testes\\umfgcloud.aplicacao.service.testes.csproj|solutionrelative:umfgcloud.aplicacao.service.testes\\classes\\produtoservicotestes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoServicoTestes.cs",
+              "DocumentMoniker": "C:\\Users\\facec.lab04\\Downloads\\2026-programacao-iv-api-catalogo-main\\2026-programacao-iv-api-catalogo-main\\umfgcloud.loja.service\\umfgcloud.aplicacao.service.testes\\Classes\\ProdutoServicoTestes.cs",
+              "RelativeDocumentMoniker": "umfgcloud.aplicacao.service.testes\\Classes\\ProdutoServicoTestes.cs",
+              "ToolTip": "C:\\Users\\facec.lab04\\Downloads\\2026-programacao-iv-api-catalogo-main\\2026-programacao-iv-api-catalogo-main\\umfgcloud.loja.service\\umfgcloud.aplicacao.service.testes\\Classes\\ProdutoServicoTestes.cs",
+              "RelativeToolTip": "umfgcloud.aplicacao.service.testes\\Classes\\ProdutoServicoTestes.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAAAN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T22:57:04.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

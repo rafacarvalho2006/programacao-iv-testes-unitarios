@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "d9kLbMWwr94nXaYm0mIB2zB7z/9b2ib2Dez1c7ySVxo=",
+  "Source": "umfgcloud.loja.webapi",
+  "BasePath": "_content/umfgcloud.loja.webapi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
