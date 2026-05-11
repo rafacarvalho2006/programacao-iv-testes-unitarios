@@ -95,6 +95,35 @@ namespace umfgcloud.aplicacao.service.testes.Classes
 
               
                 await Assert.ThrowsExceptionAsync<InvalidDataException>(() => servico.AdicionarAsync(dto));
+
+            }
+
+            catch (Exception ex)
+            {
+                Assert.Fail(ex.Message);
+            }
+        }
+        //teste a quesito de curiosidade com valor negativo
+        [TestMethod]
+        [Owner(C_OWNER)]
+        [TestCategory(C_CATEGORY)]
+        public async Task ProdutoServico_AdicionarAsync_FalhaValorVendaNegativo()
+        {
+            try
+            {
+                // Arrange
+                using var context = GetSqlServerDatabaseContext(Guid.NewGuid().ToString());
+                var servico = GetProdutoServicoValidJWT(context);
+                var dto = new ProdutoDTO.ProdutoRequest()
+                {
+                    Descricao = "PRODUTO",
+                    EAN = "7891234567890",
+                    ValorCompra = 39.90m,
+                    ValorVenda = -89.90m,
+                };
+
+                // Act / Assert
+                await Assert.ThrowsExceptionAsync<InvalidDataException>(() => servico.AdicionarAsync(dto));
             }
             catch (Exception ex)
             {
@@ -102,7 +131,6 @@ namespace umfgcloud.aplicacao.service.testes.Classes
             }
         }
 
-      
 
         [TestMethod]
         [Owner(C_OWNER)]
@@ -205,8 +233,28 @@ namespace umfgcloud.aplicacao.service.testes.Classes
                 Assert.Fail(ex.Message);
             }
         }
+      //teste a quesito de curiosidade, teste com ID inexistente
+        [TestMethod]
+        [Owner(C_OWNER)]
+        [TestCategory(C_CATEGORY)]
+        public async Task ProdutoServico_RemoverAsync_Falha_NaoEncontrado()
+        {
+            try
+            {
+                // Arrange
+                using var context = GetSqlServerDatabaseContext(Guid.NewGuid().ToString());
+                var servico = GetProdutoServicoValidJWT(context);
+                var idInexistente = Guid.NewGuid();
 
-        
+                // Act / Assert
+                await Assert.ThrowsExceptionAsync<ApplicationException>(() => servico.RemoverAsync(idInexistente));
+            }
+            catch (Exception ex)
+            {
+                Assert.Fail(ex.Message);
+            }
+        }
+
 
         [TestMethod]
         [Owner(C_OWNER)]
@@ -268,6 +316,7 @@ namespace umfgcloud.aplicacao.service.testes.Classes
 
               
                 await Assert.ThrowsExceptionAsync<ApplicationException>(() => servico.AtualizarAsync(dtoAtualizacao));
+
             }
             catch (Exception ex)
             {

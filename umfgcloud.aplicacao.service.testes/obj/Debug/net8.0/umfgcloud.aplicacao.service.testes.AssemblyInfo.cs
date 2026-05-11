@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("umfgcloud.aplicacao.service.testes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d01f60f968f68281b52adf695ef99f573c155dbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("umfgcloud.aplicacao.service.testes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("umfgcloud.aplicacao.service.testes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
